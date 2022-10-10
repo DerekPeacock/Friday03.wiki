@@ -29,3 +29,7 @@ a value that is not an integer.
 | Menu Choice | choice = 0 | Error Message | Error Message | and try again |
 | Menu Choice | choice = 6 | Error Message | Error Message | and try again |
 | Menu Choice | choice = "one" | Error Message | Error Message | and try again |
+
+### Black Box Tests on Add Song
+| Test  | Data  | Expected Result | Actual Result | Comment |
+|-------|-------|-----------------|---------------|---------|

@@ -12,4 +12,5 @@ The application has the following features:
 4. Print a list of songs over a given number of plays
 
 ## Testing
-
+### Main Menu and Add Song
+![Add Song 1]()

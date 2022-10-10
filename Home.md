@@ -14,3 +14,8 @@ The application has the following features:
 ## Testing
 ### Main Menu and Add Song
 ![Add Song 1](https://github.com/DerekPeacock/Friday03/blob/main/images/Add%2001.png)
+
+| Test  | Data  | Expected Result | Actual Result | Commnet |
+|-------|-------|-----------------|---------------|---------|
+| Menu Choice | choice=1 | Add Song Called | Add Song called | 
+

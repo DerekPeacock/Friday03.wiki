@@ -15,7 +15,17 @@ The application has the following features:
 ### Main Menu and Add Song
 ![Add Song 1](https://github.com/DerekPeacock/Friday03/blob/main/images/Add%2001.png)
 
-| Test  | Data  | Expected Result | Actual Result | Commnet |
-|-------|-------|-----------------|---------------|---------|
-| Menu Choice | choice=1 | Add Song Called | Add Song called | 
+### Black Box Tests on Menu
+I need to test all the values 1 to 5 and a value less thatn1 and grater than 5, and
+a value that is not an integer.
 
+| Test  | Data  | Expected Result | Actual Result | Comment |
+|-------|-------|-----------------|---------------|---------|
+| Menu Choice | choice = 1 | Add Song Called | Add Song called | ok |
+| Menu Choice | choice = 2 | Delete Song Called | Delete Song called | ok |
+| Menu Choice | choice = 3 | Print All Song Called | Print All called | ok |
+| Menu Choice | choice = 4 | Print Pops Called | Print Pops called | ok |
+| Menu Choice | choice = 5 | Quit App | Quit App | ok |
+| Menu Choice | choice = 0 | Error Message | Error Message | and try again |
+| Menu Choice | choice = 6 | Error Message | Error Message | and try again |
+| Menu Choice | choice = "one" | Error Message | Error Message | and try again |

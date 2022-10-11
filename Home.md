@@ -33,3 +33,12 @@ a value that is not an integer.
 ### Black Box Tests on Add Song
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
+
+## Evaluation (10 Marks)
+The student should add five limitations or useful extensions that could be added to the application
+
+1. Improvement, Extension or limitation
+2. Improvement, Extension or limitation
+3. Improvement, Extension or limitation
+4. Improvement, Extension or limitation
+5. Improvement, Extension or limitation

@@ -34,7 +34,7 @@ a value that is not an integer.
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
 
-## Evaluation (10 Marks)
+## Evaluation
 The student should add five limitations or useful extensions that could be added to the application
 
 1. Improvement, Extension or limitation

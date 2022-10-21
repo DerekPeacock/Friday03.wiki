@@ -13,7 +13,7 @@ The application has the following features:
 
 ## Testing
 ### Main Menu and Add Song
-![Add Song 1](https://github.com/DerekPeacock/Friday03/blob/main/images/Add%2001.png)
+![Menu Screenshot](https://github.com/DerekPeacock/Friday13/blob/main/images/MenuScreenshot.png)
 
 ### Black Box Tests on Menu Choice
 I need to test all the values 1 to 5 and a value less thatn1 and grater than 5, and

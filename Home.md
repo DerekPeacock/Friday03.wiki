@@ -1,10 +1,10 @@
 # Testing CW1 Assessment
 
-Please copy the following wiki page and add it to your wiki.
+Please copy the following **Testing** wiki page and add it to your wiki.
 You can copy the page by opening it, placing your cursor at the
 end of the URL in the browser address bar and pressing return.
 
-You will see the Markdown code which you can then copy, create a new wiki
+You will then see the Markdown code which you can copy, create a new wiki
 page in your repository, and then paste in the copied Markdown code.
 
 Alternatively you can add a Readme.md if you go to the code root of you

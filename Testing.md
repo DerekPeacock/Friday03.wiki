@@ -1,5 +1,9 @@
-# CW1 Assessment
-## by Derek Peacock 
+# CW1 Assessment: Testing by Student Name
+
+## Introduction
+This wiki page can be copied and used as a template for the testing evidence required for the first CO452 Assessment 2022.
+Please make sure it has ypur name at the top, and alter any of the content below.
+Please remember if you do not show evidence of testing in this page then you will not get marks for any code that has not been tested.
 
 ## Song List App
 This is a basic console application that will emulate the main features of a music streaming service such as Spotify or Apple Music. The basic application is able to store a list of song objects. Each song object can store the artist’s name, the song title and the current number of times the song has been played.  
@@ -12,12 +16,15 @@ The application has the following features:
 4. Print a list of songs over a given number of plays
 
 ## Testing
+Insert sufficient screen shots to illustrate that all the features work.
+
 ### Main Menu and Add Song
 ![Menu Screenshot](https://github.com/DerekPeacock/Friday13/blob/main/images/MenuScreenshot.png)
 
 ### Black Box Tests on Menu Choice
-I need to test all the values 1 to 5 and a value less thatn1 and grater than 5, and
-a value that is not an integer.
+
+You need to test all the valid choices in the menu such as 1 to 5 and a values < 1 and > 5, and
+a value that is not a valid integer.
 
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
@@ -31,6 +38,14 @@ a value that is not an integer.
 | Menu Choice | choice = "one" | Error Message | Error Message | and try again |
 
 ### Black Box Tests on Add Song
+| Test  | Data  | Expected Result | Actual Result | Comment |
+|-------|-------|-----------------|---------------|---------|
+
+### Black Box Tests on Remove Song
+| Test  | Data  | Expected Result | Actual Result | Comment |
+|-------|-------|-----------------|---------------|---------|
+
+### Black Box Tests on Print Songs
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
 

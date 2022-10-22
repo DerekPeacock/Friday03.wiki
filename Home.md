@@ -9,4 +9,4 @@ page in your repository, and then paste in the copied Markdown code.
 
 [CW1 Testing Template](https://github.com/DerekPeacock/Friday03/wiki/Testing)
 
-[Guide to using Markdown]()
+[Markdown Guide Cheat Sheet](https://www.markdownguide.org/cheat-sheet/)

@@ -1,5 +1,4 @@
 # Testing CW1 Assessment
-## by Derek Peacock 
 
 Please copy the following wiki page and add it to your wiki.
 You can copy the page by opening it, placing your cursor at the

@@ -25,7 +25,7 @@ Insert sufficient screen shots to illustrate that all the features work.
 ![Add Song Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/AddSong.png)
 
 ### Delete Song
-![Delete Song Screenshot]()
+![Delete Song Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/DeleteSong.png)
 
 ### Print Top Songs
 ![Print Top Songs Screenshot]()

@@ -28,7 +28,7 @@ Insert sufficient screen shots to illustrate that all the features work.
 ![Delete Song Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/DeleteSong.png)
 
 ### Print Top Songs
-![Print Top Songs Screenshot]()
+![Print Top Songs Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/PrintTopSongs.png)
 
 ### Black Box Tests on Menu Choice
 

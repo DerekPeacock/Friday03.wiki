@@ -22,13 +22,13 @@ Insert sufficient screen shots to illustrate that all the features work.
 ![Print All Songs Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/PrintAllSongs.png)
 
 ### Add Song
-![]()
+![Add Song Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/AddSong.png)
 
 ### Delete Song
-![]()
+![Delete Song Screenshot]()
 
 ### Print Top Songs
-![]()
+![Print Top Songs Screenshot]()
 
 ### Black Box Tests on Menu Choice
 

@@ -18,8 +18,17 @@ The application has the following features:
 ## Testing
 Insert sufficient screen shots to illustrate that all the features work.
 
-### Main Menu and Add Song
-![Menu Screenshot](https://github.com/DerekPeacock/Friday13/blob/main/images/MenuScreenshot.png)
+### Main Menu Print All Songs
+![Print All Songs Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/PrintAllSongs.png)
+
+### Add Song
+![]()
+
+### Delete Song
+![]()
+
+### Print Top Songs
+![]()
 
 ### Black Box Tests on Menu Choice
 

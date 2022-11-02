@@ -52,14 +52,21 @@ a value that is not a valid integer.
 ### Black Box Tests on Add Song
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
+| Add Song | title="Title"<br/>artist="Artist"<br/>plays=99999 | Song added |  |  |
 
 ### Black Box Tests on Remove Song
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
+| Remove Song | id = 3 | Song 3 removed |  |  |
+| Remove Song | id = 33 | Error Message |  |  |
 
 ### Black Box Tests on Print Songs
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
+| Print All | choice=3 | 10 Songs Printed |   |   |
+| Print Top Songs | plays = 1,000,000 | 2 Songs Printed |   |   |
+| Print Top Songs | plays = 0 | 10 Songs Printed |   |   |
+| Print Top Songs | plays = 1,000,000,000 | 0 Songs Printed |   |   |
 
 ## Evaluation
 The student should add five limitations or useful extensions that could be added to the application
